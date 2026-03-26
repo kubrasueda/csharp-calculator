@@ -14,5 +14,9 @@ This is a simple calculator application developed using C# and Windows Forms.
 - C#
 - Windows Forms
 
+## Application Preview
+
+![Calculator UI](calculator.png)
+
 ## Note
 This project was developed as part of my university coursework.
